@@ -1,0 +1,12 @@
+{
+  "name": "vedes",
+  "version": "1.0.0",
+  "description": "A simple CLI tool created by Tejas Ghoti",
+  "main": "index.js",
+  "bin": {
+    "vedes": "./index.js"
+  },
+  "keywords": ["cli", "vedes", "tool"],
+  "author": "Tejas Ghoti",
+  "license": "MIT"
+}
